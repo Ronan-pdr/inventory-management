@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,20 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restock orders have been submitted yet',
+      days: '{count} days',
+      table: {
+        orderNumber: 'Order Number',
+        items: 'Items',
+        submittedDate: 'Submitted',
+        leadTime: 'Lead Time',
+        expectedDelivery: 'Expected Delivery',
+        totalCost: 'Total Cost',
+        status: 'Status'
+      }
+    },
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -186,6 +201,34 @@ export default {
       trend: 'Trend',
       period: 'Period'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restock orders based on forecasted demand and your budget',
+    budget: 'Budget',
+    orderTotal: 'Order Total',
+    remaining: 'Remaining Budget',
+    items: 'Items to Order',
+    leadTime: 'Longest Lead Time',
+    days: 'days',
+    recommendations: 'Recommended Order',
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    },
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    success: 'Restock order {orderNumber} was submitted successfully.',
+    viewOrders: 'View orders',
+    error: 'Failed to place restock order: {message}',
+    empty: 'The current budget is too low to order any items. Increase the budget to see recommendations.'
   },
 
   // Filters

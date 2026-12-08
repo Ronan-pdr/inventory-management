@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: helpdesk-app-nested-routes
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The seven-route helpdesk app gets a left sidebar with icons, grouped sections,
+  an icon-rail collapse and a mobile drawer. Settings stays highlighted on its nested
+  /settings/profile and /settings/billing pages. The header search (which routes to
+  /tickets?q=), alerts button and avatar move to a top bar and keep working. The wide
+  tickets table scrolls inside its card instead of the page, and the app still builds.

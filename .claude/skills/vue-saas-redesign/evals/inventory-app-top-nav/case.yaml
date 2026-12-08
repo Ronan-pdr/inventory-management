@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: inventory-app-top-nav
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The six-page inventory app (Overview, Inventory, Orders, Finance, Demand Forecast,
+  Reports) gets a left sidebar with icons that collapses to an icon rail and turns into
+  a drawer on mobile. The language switcher, profile menu, filter bar and modals keep
+  working in their new places, labels stay translated (en/ja), no emojis are added,
+  views use a shared spacing scale, and the app still builds and renders every route.
